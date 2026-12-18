@@ -1,0 +1,10 @@
+{
+  "name": "freedomgurukul-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Freedom Gurukul website with members-only Learning Hub",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules
+.lms-local-db.json
+.lms-outbox
+.env
